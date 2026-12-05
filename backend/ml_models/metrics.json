@@ -1,0 +1,95 @@
+{
+  "model_type": "TF-IDF + LogisticRegression",
+  "dataset_size": 48,
+  "classes": [
+    "Malicious",
+    "Phishing",
+    "Safe",
+    "Spam",
+    "Suspicious"
+  ],
+  "cv_folds": 5,
+  "classification_report": {
+    "Malicious": {
+      "precision": 1.0,
+      "recall": 0.875,
+      "f1-score": 0.9333333333333333,
+      "support": 8.0
+    },
+    "Phishing": {
+      "precision": 0.7272727272727273,
+      "recall": 0.8,
+      "f1-score": 0.7619047619047619,
+      "support": 10.0
+    },
+    "Safe": {
+      "precision": 0.375,
+      "recall": 0.5,
+      "f1-score": 0.42857142857142855,
+      "support": 12.0
+    },
+    "Spam": {
+      "precision": 0.5,
+      "recall": 0.3,
+      "f1-score": 0.375,
+      "support": 10.0
+    },
+    "Suspicious": {
+      "precision": 0.375,
+      "recall": 0.375,
+      "f1-score": 0.375,
+      "support": 8.0
+    },
+    "accuracy": 0.5625,
+    "macro avg": {
+      "precision": 0.5954545454545455,
+      "recall": 0.57,
+      "f1-score": 0.5747619047619048,
+      "support": 48.0
+    },
+    "weighted avg": {
+      "precision": 0.5785984848484849,
+      "recall": 0.5625,
+      "f1-score": 0.5620535714285714,
+      "support": 48.0
+    }
+  },
+  "confusion_matrix": [
+    [
+      7,
+      1,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      8,
+      1,
+      0,
+      1
+    ],
+    [
+      0,
+      0,
+      6,
+      2,
+      4
+    ],
+    [
+      0,
+      1,
+      6,
+      3,
+      0
+    ],
+    [
+      0,
+      1,
+      3,
+      1,
+      3
+    ]
+  ],
+  "note": "Metrics computed via stratified cross-validation. Do not claim production-level accuracy without a large-scale labeled corpus."
+}

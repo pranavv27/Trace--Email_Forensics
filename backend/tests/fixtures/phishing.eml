@@ -1,0 +1,17 @@
+From: "PayPal Security Center" <security@paypa1-verify-account.xyz>
+To: victim@example.com
+Reply-To: attacker-drop@proton.me
+Return-Path: <bounce@mailer-evil.xyz>
+Subject: URGENT: Your account has been suspended - Verify immediately
+Date: Thu, 04 Dec 2026 14:22:10 +0000
+Message-ID: <phish-9912@mailer-evil.xyz>
+Authentication-Results: mx.example.com; spf=fail smtp.mailfrom=mailer-evil.xyz; dkim=fail; dmarc=fail
+Received: from unknown-host (185.220.101.4) by mx.example.com with SMTP id xyz789; Thu, 04 Dec 2026 14:22:12 +0000
+MIME-Version: 1.0
+Content-Type: text/html; charset="utf-8"
+
+<html><body>
+<p>Dear Customer,</p>
+<p>We detected unauthorized login attempts. Your account will be permanently closed within 24 hours unless you verify your identity immediately.</p>
+<p><a href="http://paypa1-verify-account.xyz/login?token=abc">Click here to verify your password and billing details</a></p>
+</body></html>

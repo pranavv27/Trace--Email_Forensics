@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+.venv/
+env/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Databases & local data
+*.db
+*.sqlite
+*.sqlite3
+backend/data/
+!backend/data/.gitkeep
+backend/ml_models/*.joblib
+backend/ml_models/*.pt
+backend/ml_models/*.bin
+
+# Secrets & env
+.env
+.env.local
+*.pem
+*.key
+client_secret*.json
+token*.json
+
+# Node / Frontend
+node_modules/
+frontend/dist/
+frontend/build/
+npm-debug.log*
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

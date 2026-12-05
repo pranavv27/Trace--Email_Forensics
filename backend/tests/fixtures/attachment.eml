@@ -1,0 +1,22 @@
+From: "Legal Dept" <notices@legal-portal.work>
+To: employee@company.com
+Subject: Action Required: Subpoena Document Attached
+Date: Thu, 04 Dec 2026 18:00:00 +0000
+Message-ID: <att-771@legal-portal.work>
+Authentication-Results: mx.company.com; spf=softfail; dkim=fail; dmarc=fail
+Received: from host.legal-portal.work (192.0.2.99) by mx.company.com; Thu, 04 Dec 2026 18:00:01 +0000
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="BOUNDARY123"
+
+--BOUNDARY123
+Content-Type: text/plain; charset="utf-8"
+
+Please open the attached document immediately to review the court notice.
+
+--BOUNDARY123
+Content-Type: application/octet-stream; name="subpoena_viewer.docm"
+Content-Disposition: attachment; filename="subpoena_viewer.docm"
+Content-Transfer-Encoding: base64
+
+TVqQAAMAAAAEAAAA//8AALgAAAAAAAAAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+--BOUNDARY123--

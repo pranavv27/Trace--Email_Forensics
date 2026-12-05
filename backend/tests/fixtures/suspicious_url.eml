@@ -1,0 +1,11 @@
+From: "Shipping Notice" <notify@parcel-updates.info>
+To: user@example.com
+Subject: Delivery Attempt Failed - Confirm Address
+Date: Thu, 04 Dec 2026 17:10:00 +0000
+Message-ID: <ship-882@parcel-updates.info>
+Authentication-Results: mx.example.com; spf=pass; dkim=none; dmarc=none
+Received: from mail.parcel-updates.info (203.0.113.77) by mx.example.com; Thu, 04 Dec 2026 17:10:02 +0000
+Content-Type: text/plain; charset="utf-8"
+
+Your parcel could not be delivered.
+Track here: http://192.168.1.10/login or http://bit.ly/fake-parcel-track

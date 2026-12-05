@@ -1,0 +1,14 @@
+From: "CEO Office" <ceo@trusted-corp.com>
+To: finance@trusted-corp.com
+Reply-To: urgent-payments@external-mail.top
+Return-Path: <spoof@mailer-relay.top>
+Subject: Urgent Wire Transfer Needed Today
+Date: Thu, 04 Dec 2026 16:00:00 +0000
+Message-ID: <spoof-441@mailer-relay.top>
+Authentication-Results: mx.trusted-corp.com; spf=fail smtp.mailfrom=mailer-relay.top; dkim=fail; dmarc=fail
+Received: from relay.mailer-relay.top (198.51.100.42) by mx.trusted-corp.com with ESMTP id spf001; Thu, 04 Dec 2026 16:00:02 +0000
+Content-Type: text/plain; charset="utf-8"
+
+Hi,
+I am in a board meeting and need you to process an urgent wire transfer immediately.
+Reply to this email once completed.
